@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "icon-tile-stack",
+        "value": "*",
+        "files": [
+          "website/index.html"
+        ],
+        "createdAt": "2026-12-27T06:35:50.277Z",
+        "reason": "Agent: feature rows use a three-column CSS grid with the glyph beside the heading; detector calls it stacked, but it is not above the heading."
+      },
+      {
+        "rule": "icon-tile-stack",
+        "value": "*",
+        "files": [
+          "pages-dist/index.html"
+        ],
+        "createdAt": "2026-12-27T06:36:04.544Z",
+        "reason": "Agent: generated Pages copy of website/index.html; feature glyph is in the adjacent grid column, not stacked above the heading."
+      }
+    ]
+  }
+}
